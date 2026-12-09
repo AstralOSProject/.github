@@ -8,10 +8,12 @@
 | **Clock font** | Choose the typeface used for the lockscreen clock. |
 | **Control center** | Completely new control center. |
 
-### AI features
-| --- | --- |
-| **AstralAI** | AstralOS chatbot |
-| **Astral Intelligence** | AstralOS assistant |
+### **AI Features**
+
+| Feature                 | Description                                                                       |
+| ----------------------- | --------------------------------------------------------------------------------- |
+| **AstralAI**            | AI-powered chatbot integrated into AstralOS                                       |
+| **Astral Intelligence** | Intelligent device assistant that can interact with your device and perform tasks |
 
 ### Gestures
 
