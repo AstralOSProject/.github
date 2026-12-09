@@ -8,6 +8,11 @@
 | **Clock font** | Choose the typeface used for the lockscreen clock. |
 | **Control center** | Completely new control center. |
 
+### AI features
+| --- | --- |
+| **AstralAI** | AstralOS chatbot |
+| **Astral Intelligence** | AstralOS assistant |
+
 ### Gestures
 
 | Gesture | Action |
