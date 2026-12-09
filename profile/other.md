@@ -9,5 +9,6 @@
 | Samsung Galaxy S10                                     | beyond1lte | Official | @bearbeing |
 | Nothing Phone (2)                                      | Pong | Official | @bearbeing |
 | Samsung Galaxy S7                                      | herolte | Official | @bearbeing |
+| moto edge 40 pro                                        | rtwo | Official | @jonte1806 |
 
 **More devices will be added soon.**
